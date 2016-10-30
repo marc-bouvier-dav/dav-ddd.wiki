@@ -5,3 +5,4 @@ Welcome to the dav-ddd wiki!
  - Bien définir les bounded contexts
  - séparer requêtes (queries) des commandes (CQRS)
  - [Building microservices with event sourcing and CQRS](https://www.youtube.com/watch?v=A0goyZ9F4bg)
+ - Représentation des évènements : JSON
